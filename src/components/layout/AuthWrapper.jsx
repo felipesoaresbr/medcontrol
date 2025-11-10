@@ -1,11 +1,10 @@
-import { View } from "react-native";
-import Icon from "../Icon";
+import { View, Image } from "react-native";
 
 const AuthWrapper = ({ children }) => {
     return (
-        <View className="flex-1 bg-red-300">
+        <View className="flex-1 bg-green-200">
             <View className="p-10 items-center">
-                <Icon className="scale-125"/>
+                <Image className="scale-125"/>
             </View>
 
             {children}
